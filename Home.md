@@ -35,6 +35,10 @@ Code for Sapporoの さっぽろ保育園マップの川崎版を作成したい
     - フリーでオープンソースの地理情報システム
     - http://qgis.org/ja/site/
 
+### 関連情報
+- [一般財団法人 川崎市保育会](http://hoikukai.com/)
+    - [加盟施設](http://hoikukai.com/03_01_zentai.html)
+
 ### マップデータ
 - [川崎版保育園マップデータ - kawasaki_ppmm_data](https://docs.google.com/spreadsheets/d/1wcKzZPd8gFnORUynqZUF5WXzZilLE3wqbDF9MBJMMA4/edit)
 - [【仕様】さっぽろ保育園マップデータ仕様 - Properties](https://docs.google.com/spreadsheets/d/1AjJHOaMbmw6PnnvTzy6qJl5_NyNuVLhfkv3sCAyARCI/edit)
