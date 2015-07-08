@@ -37,6 +37,6 @@ Code for Sapporoの さっぽろ保育園マップの川崎版を作成したい
 
 ### マップデータ
 - [川崎版保育園マップデータ - kawasaki_ppmm_data](https://docs.google.com/spreadsheets/d/1wcKzZPd8gFnORUynqZUF5WXzZilLE3wqbDF9MBJMMA4/edit)
-- [【仕様】さっぽろ保育園マップデータ仕様 - Properties](https://docs.google.com/spreadsheets/d/1ZhG837pMo9oLUoeZ1JG3gGw8gOlCSAAkV1SLIdwlXWA/edit)
+- [【仕様】さっぽろ保育園マップデータ仕様 - Properties](https://docs.google.com/spreadsheets/d/1AjJHOaMbmw6PnnvTzy6qJl5_NyNuVLhfkv3sCAyARCI/edit)
 - [【参考】さっぽろ保育園マップデータ - ppmm_data](https://docs.google.com/spreadsheets/d/1ZhG837pMo9oLUoeZ1JG3gGw8gOlCSAAkV1SLIdwlXWA/edit)
 - [【参考】さっぽろ保育園のデータ情報 (DropBox)](https://www.dropbox.com/sh/bfks4rabcfswvln/AAAtTFHD6jg6BFR_JXuMmW-wa?dl=0)
