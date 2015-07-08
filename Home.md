@@ -38,6 +38,7 @@ Code for Sapporoの さっぽろ保育園マップの川崎版を作成したい
 ### 関連情報
 - [一般財団法人 川崎市保育会](http://hoikukai.com/)
     - [加盟施設](http://hoikukai.com/03_01_zentai.html)
+- [子育て支援情報サービスかながわ](http://c.rakuraku.or.jp/)
 
 ### マップデータ
 - [川崎版保育園マップデータ - kawasaki_ppmm_data](https://docs.google.com/spreadsheets/d/1wcKzZPd8gFnORUynqZUF5WXzZilLE3wqbDF9MBJMMA4/edit)
