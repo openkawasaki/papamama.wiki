@@ -35,7 +35,6 @@ Code for Sapporoの さっぽろ保育園マップの川崎版を作成したい
     - フリーでオープンソースの地理情報システム
     - http://qgis.org/ja/site/
 
-
 ### マップデータ
 
 - 川崎版保育園マップデータ- kawasaki_ppmm_data
@@ -45,4 +44,4 @@ Code for Sapporoの さっぽろ保育園マップの川崎版を作成したい
 -【参考】さっぽろ保育園マップデータ - ppmm_data
     - https://docs.google.com/spreadsheets/d/1ZhG837pMo9oLUoeZ1JG3gGw8gOlCSAAkV1SLIdwlXWA/edit
 -【参考】さっぽろ保育園のデータ情報
-    - - https://www.dropbox.com/sh/bfks4rabcfswvln/AAAtTFHD6jg6BFR_JXuMmW-wa?dl=0
+    - https://www.dropbox.com/sh/bfks4rabcfswvln/AAAtTFHD6jg6BFR_JXuMmW-wa?dl=0
