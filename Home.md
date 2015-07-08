@@ -1,0 +1,37 @@
+川崎保育園マップ メモ
+-----------
+Code for Sapporoの さっぽろ保育園マップの川崎版を作成したい。
+地図系の処理は、他にも応用が効くので基礎を習得出来そう
+
+### [Code for Sapporo](http://www.codeforsapporo.org/)
+
+#### さっぽろ保育園マップ
+- http://www.codeforsapporo.org/papamama/
+- http://papamama.codeforsapporo.org/
+- https://github.com/codeforsapporo/papamama/
+
+- [さっぽろ保育園マップと仲間たち (Facebookグループ)](https://www.facebook.com/groups/899405606784700/949173978474529/)
+- [さっぽろ保育園マップ　これからどうしよう？ (SlideShare)](http://www.slideshare.net/Mayumit/udc2015-50243801)
+- [メイキング・オブ・ザ・さっぽろ保育園マップ (SlideShare)](http://www.slideshare.net/yuske.suzki/ss-50261144)
+
+### 関連技術情報
+- GitHub Pageで動作 (Webアプリ)
+- HTML/CSS/JavaScript
+- jQuery2, jQuery mobile, OpenLayer3
+    - Leaflet.js (ver.2で対応)
+- GeoJSON
+- Excelで保育施設データ作成
+- 自治体の公式サイト
+    - 認可保育所、認可外保育所、幼稚園
+- 川崎市のこどもの施設案内
+    - http://www.city.kawasaki.jp/kurashi/category/17-2-10-0-0-0-0-0-0-0.htm
+- 国土数値情報 (国土交通省)l
+    - 福祉施設 (保育所・幼稚園)、学校、小学校区、中学校区、鉄道
+    - http://nlftp.mlit.go.jp/ksj/
+- ジオコーディング
+    - CSVアドレスマッチングサービス (東京大学)
+        - http://newspat.csis.u-tokyo.ac.jp/geocode-cgi/geocode.cgi?action=start
+    - QGIS
+        - フリーでオープンソースの地理情報システム
+        - http://qgis.org/ja/site/
+
