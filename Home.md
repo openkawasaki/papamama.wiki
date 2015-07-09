@@ -4,6 +4,9 @@ Code for Sapporoの さっぽろ保育園マップの川崎版を作成したい
 地図系の処理は、他にも応用が効くので基礎を習得出来そう。
 川崎には保育園マップは他にもあるが、それとの違いは何なのか？そのその新たに作る必要があるのか？
 
+### 情報交換用のSlack
+- [Slack#papamama](https://openkawasaki.slack.com/messages/papamama/)
+
 ### [Code for Sapporo](http://www.codeforsapporo.org/)
 
 #### さっぽろ保育園マップ
