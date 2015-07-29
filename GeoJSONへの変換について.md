@@ -9,8 +9,10 @@ npm install
 
 実行
 ```
-./csv2geojson -lat X -lon Y ./saiwaiku.csv 2>saiwai.geojson
+./csv2geojson --lat X --lon Y  ./saiwaiku.csv > saiwai.geojson
 ```
-
-緯度・経度のカラム指定がうまく行っていないようで、うまくGeoJSONに変換できていません。
 似たような感じにはなりますが、/data/nurseryFacilities.geojsonそのものにはなりません。
+``--crs``
+オプションの指定はできますが、
+``"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },``
+部分が指定できていません。
