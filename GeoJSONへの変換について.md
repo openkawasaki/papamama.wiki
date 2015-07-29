@@ -11,6 +11,7 @@ npm install
 ```
 ./csv2geojson --lat Y --lon X  ./saiwaiku.csv > saiwai.geojson
 ```
+表示はできました。
 似たような感じにはなりますが、/data/nurseryFacilities.geojsonそのものにはなりません。
 ``--crs``
 オプションの指定はできますが、
