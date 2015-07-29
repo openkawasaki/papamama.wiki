@@ -9,7 +9,7 @@ npm install
 
 実行
 ```
-./csv2geojson --lat X --lon Y  ./saiwaiku.csv > saiwai.geojson
+./csv2geojson --lat Y --lon X  ./saiwaiku.csv > saiwai.geojson
 ```
 似たような感じにはなりますが、/data/nurseryFacilities.geojsonそのものにはなりません。
 ``--crs``
