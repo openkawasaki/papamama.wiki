@@ -3,6 +3,7 @@ https://github.com/mapbox/csv2geojson
 インストール
 ```
 git clone https://github.com/mapbox/csv2geojson.git
+cd csv2geojson.git
 npm install
 ```
 
