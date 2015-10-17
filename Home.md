@@ -27,8 +27,6 @@ Code for Sapporoの さっぽろ保育園マップの川崎版を作成したい
 - Excelで保育施設データ作成
 - 自治体の公式サイト
     - 認可保育所、認可外保育所、幼稚園
-- 川崎市のこどもの施設案内
-    - http://www.city.kawasaki.jp/kurashi/category/17-2-10-0-0-0-0-0-0-0.html
 - 国土数値情報 (国土交通省)l
     - 福祉施設 (保育所・幼稚園)、学校、小学校区、中学校区、鉄道
     - http://nlftp.mlit.go.jp/ksj/
@@ -56,3 +54,22 @@ Code for Sapporoの さっぽろ保育園マップの川崎版を作成したい
 - leaflet: leaflet branch 
 - kawasaki: kawasaki branch
 - gh-pages: Webサイト公開用
+
+### 川崎のこども施設
+- 川崎市のこどもの施設案内
+    - http://www.city.kawasaki.jp/kurashi/category/17-2-10-0-0-0-0-0-0-0.html
+- 認可保育所一覧
+    - http://www.city.kawasaki.jp/kurashi/category/17-2-10-1-0-0-0-0-0-0.html
+- 家庭的保育事業一覧
+    - http://www.city.kawasaki.jp/kurashi/category/17-2-10-3-0-0-0-0-0-0.html
+- 小規模保育事業等一覧
+    - http://www.city.kawasaki.jp/kurashi/category/17-2-10-25-0-0-0-0-0-0.html
+- おなかま保育室一覧
+    - http://www.city.kawasaki.jp/kurashi/category/17-2-10-2-0-0-0-0-0-0.html
+- 川崎認定保育園一覧
+    - http://www.city.kawasaki.jp/kurashi/category/17-2-10-24-0-0-0-0-0-0.html
+    - http://www.city.kawasaki.jp/259/cmsfiles/contents/0000047/47262/0410kisonnennitirann.pdf		
+- 地域保育園一覧
+    - http://www.city.kawasaki.jp/kurashi/category/17-2-10-6-0-0-0-0-0-0.html			
+- 幼稚園一覧
+    - http://www.city.kawasaki.jp/kurashi/category/17-2-10-25-0-0-0-0-0-0.html
